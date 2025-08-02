@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Texto Animado</title>
+  <style>
+    body {
+      background-color: black;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      flex-direction: column;
+    }
+
+    .letra {
+      display: inline-block;
+      opacity: 0;
+      animation: aparecer 0.5s forwards;
+      font-size: 40px;
+      margin: 2px;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 🎆 Fuegos artificiales */
+    .fuego {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: white;
+      animation: explotar 1s infinite;
+    }
+
+    @keyframes explotar {
+      0% {
+        transform: scale(0.2);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(2);
+        opacity: 0;
+      }
+    }
+
+    .fuego:nth-child(1) { top: 20%; left: 30%; background-color: red; animation-delay: 0s; }
+    .fuego:nth-child(2) { top: 40%; left: 70%; background-color: yellow; animation-delay: 0.5s; }
+    .fuego:nth-child(3) { top: 60%; left: 50%; background-color: cyan; animation-delay: 1s; }
+    .fuego:nth-child(4) { top: 80%; left: 20%; background-color: lime; animation-delay: 1.5s; }
+    .fuego:nth-child(5) { top: 10%; left: 80%; background-color: magenta; animation-delay: 2s; }
+  </style>
+</head>
+<body>
+  <!-- Fuegos artificiales -->
+  <div class="fuego"></div>
+  <div class="fuego"></div>
+  <div class="fuego"></div>
+  <div class="fuego"></div>
+  <div class="fuego"></div>
+
+  <!-- Texto animado -->
+  <div>
+    <span class="letra" style="animation-delay: 0s; color: red;">F</span>
+    <span class="letra" style="animation-delay: 0.2s; color: orange;">E</span>
+    <span class="letra" style="animation-delay: 0.4s; color: yellow;">L</span>
+    <span class="letra" style="animation-delay: 0.6s; color: green;">I</span>
+    <span class="letra" style="animation-delay: 0.8s; color: cyan;">Z</span>
+    <br>
+    <span class="letra" style="animation-delay: 1s; color: white;">C</span>
+    <span class="letra" style="animation-delay: 1.2s; color: purple;">U</span>
+    <span class="letra" style="animation-delay: 1.4s; color: pink;">M</span>
+    <span class="letra" style="animation-delay: 1.6s; color: brown;">P</span>
+    <span class="letra" style="animation-delay: 1.8s; color: gray;">L</span>
+    <span class="letra" style="animation-delay: 2s; color: blue;">E</span>
+    <span class="letra" style="animation-delay: 2.2s; color: cyan;">A</span>
+    <span class="letra" style="animation-delay: 2.4s; color: yellow;">Ñ</span>
+    <span class="letra" style="animation-delay: 2.6s; color: red;">O</span>
+    <span class="letra" style="animation-delay: 2.8s; color: orange;">S</span>
+  </div>
+</body>
+</html>
+
